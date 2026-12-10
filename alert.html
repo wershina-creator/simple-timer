@@ -1,0 +1,22 @@
+<!-- FILE: alert.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Simple Timer</title>
+<style>
+  * { box-sizing: border-box; user-select: none; }
+  html, body { width: 100%; height: 100%; margin: 0; padding: 18px; overflow: hidden; background: radial-gradient(circle at 50% 42%, #3e6da8, #314c70 46%, #243242); color: #ffffff; font-family: sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+  h2 { margin: 0 0 8px; font-size: 22px; font-weight: 700; color: #f5dfc2; }
+  p { margin: 0 0 18px; font-size: 14px; color: #d3e1f2; }
+  button { padding: 10px 36px; border-radius: 8px; border: 1px solid #206358; background: #389989; color: #ffffff; font-size: 15px; font-weight: 700; cursor: pointer; box-shadow: 0 3px 7px rgba(0,0,0,0.28); }
+  button:hover { background: #2f8778; }
+</style>
+</head>
+<body>
+  <h2 id="title">Time's up!</h2>
+  <p id="label">Timer finished</p>
+  <button type="button" id="okBtn">OK</button>
+  <script src="alert.js"></script>
+</body>
+</html>

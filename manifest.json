@@ -1,0 +1,27 @@
+// FILE: manifest.json
+{
+  "manifest_version": 3,
+  "name": "Simple Timer",
+  "version": "1.0.0",
+  "description": "Aesthetic countdown timer with live particle physics, smooth dial animations, and mouse wheel or drag controls.",
+  "permissions": [
+    "alarms",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Simple Timer"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "simple-timer@omsk.dev",
+      "strict_min_version": "121.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  }
+}
